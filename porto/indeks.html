@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Portofolio — Alyion Nita | Front-End Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ========== NAVBAR ========== -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-line"></span>
+                <span>ALYION NITA</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About Me</a></li>
+                <li><a href="#education" class="nav-link">Pendidikan</a></li>
+                <li><a href="#experience" class="nav-link">Experience</a></li>
+                <li><a href="#sertifikat" class="nav-link">Sertifikat</a></li>
+                <li><a href="#project" class="nav-link">Project</a></li>
+                <li><a href="#skill" class="nav-link">Skill</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ========== HERO SECTION ========== -->
+    <section id="home" class="hero">
+        <div class="hero-wrapper">
+            <div class="hero-content">
+                <p class="hero-sub">
+                    <span class="hero-icon"></span>
+                    ALYION NITA
+                </p>
+                <h1 class="hero-title">PORTFOLIO</h1>
+                <div class="hero-tag">
+                    <span>FRONT-END WEB DEVELOPER</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-footer">
+            <span>www.linkedin.com/in/alyion-nita-1aa178339</span>
+        </div>
+    </section>
+
+    <!-- ========== ABOUT ME ========== -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">ABOUT <span class="title-accent">ME</span></h2>
+            <div class="about-grid">
+                <div class="about-img">
+                    <img src="AKUUU.png" alt="Foto Alyion Nita" class="foto-profil">
+                </div>
+                <div class="about-text">
+                    <h3>Halo, Saya Alyion Nita</h3>
+                    <p>Mahasiswa Program Studi Sistem Informasi di Institut Teknologi Batam dengan pemahaman komprehensif terhadap siklus pengembangan sistem, mulai dari analisis kebutuhan pengguna, perancangan struktur antarmuka, hingga tahap implementasi serta penyusunan dokumentasi teknis yang terstruktur.</p>
+                    <p>Terbiasa merancang tampilan menggunakan Figma dan mewujudkannya ke dalam bentuk kode melalui HTML, CSS, serta JavaScript. Melalui perkuliahan, saya juga telah memperoleh dasar pemahaman mengenai audit sistem informasi dan penerapan tata kelola teknologi informasi yang baik.</p>
+                    <div class="about-info">
+                        <div><strong>Nama:</strong> Alyion Nita</div>
+                        <div><strong>Alamat:</strong> Tiban Ayu, Sekupang, Batam</div>
+                        <div><strong>No. HP:</strong> 0852-6409-2036</div>
+                        <div><strong>Email:</strong> alyionnita.vivo22@gmail.com</div>
+                    </div>
+                    <a href="#contact" class="btn-primary">Hubungi Saya</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<!-- ========== PENDIDIKAN ========== -->
+    <section id="education" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">PENDIDIKAN</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">2023 — Sekarang</div>
+                    <div class="timeline-content">
+                        <div style="display: flex; gap: 1.2rem; align-items: flex-start; flex-wrap: wrap;">
+                            <!-- FOTO KAMPUS -->
+                            <div style="flex: 0 0 140px;">
+                                <img src="ITEBA.jpe" alt="Foto Institut Teknologi Batam" style="width: 100%; height: 120px; object-fit: cover; border-radius: 8px; border: 2px solid rgba(255,255,255,0.2);">
+                            </div>
+                            <!-- KETERANGAN -->
+                            <div style="flex: 1; min-width: 250px;">
+                                <h4>S1 Sistem Informasi</h4>
+                                <p class="timeline-place">Institut Teknologi Batam</p>
+                                <p>Sedang menempuh pendidikan dengan fokus pada pengembangan sistem informasi, perancangan antarmuka pengguna, serta penerapan tata kelola dan audit teknologi informasi.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-year">2020 — 2023</div>
+                    <div class="timeline-content">
+                        <div style="display: flex; gap: 1.2rem; align-items: flex-start; flex-wrap: wrap;">
+                            <!-- FOTO SEKOLAH -->
+                            <div style="flex: 0 0 140px;">
+                                <img src="SMA.jpg" alt="Foto SMA Negeri 1 Jemaja" style="width: 100%; height: 120px; object-fit: cover; border-radius: 8px; border: 2px solid rgba(255,255,255,0.2);">
+                            </div>
+                            <!-- KETERANGAN -->
+                            <div style="flex: 1; min-width: 250px;">
+                                <h4>SMA Negeri 1 Jemaja</h4>
+                                <p class="timeline-place">Kepulauan Anambas</p>
+                                <p>Lulus dengan catatan akademis yang baik dan aktif berpartisipasi dalam berbagai lomba, baik dalam sekolah maupun diluar sekolah.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== EXPERIENCE ========== -->
+    <section id="experience" class="section">
+        <div class="container">
+            <h2 class="section-title">PENGALAMAN <span class="title-accent">MAGANG / STUDI INDEPENDENT</span></h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-year">Sept 2025<br>—<br>Des 2025</div>
+                    <div class="timeline-content">
+                        <h4>Studi Independen & Magang</h4>
+                        <p class="timeline-place">Full-Stack Website Development & UI/UX Design — Infinite Learning Indonesia</p>
+                        <p>Menjalani program studi independen sekaligus kegiatan magang secara bersamaan dalam satu lingkungan kerja yang sama, dengan cakupan materi dan tanggung jawab sebagai berikut:</p>
+                        <ul>
+                            <li>Mempelajari dan menerapkan alur kerja pengembangan aplikasi web secara menyeluruh, mulai dari sisi front-end hingga pengelolaan basis data sederhana.</li>
+                            <li>Merancang antarmuka pengguna (UI/UX) menggunakan Figma, meliputi pembuatan wireframe, high-fidelity prototype, hingga pengujian alur pengguna.</li>
+                            <li>Menerjemahkan desain menjadi halaman web yang responsif menggunakan HTML, CSS, JavaScript, dan React.js agar dapat diakses dengan baik di berbagai perangkat.</li>
+                            <li>Bekerja secara berkelompok menggunakan sistem kontrol versi Git & GitHub dalam menyelesaikan proyek akhir program.</li>
+                            <li>Menyusun dokumentasi teknis dan laporan perkembangan kegiatan secara rutin selama masa program berlangsung.</li>
+                        </ul>
+                        <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: 10px;">
+                            <a href="#sertifikat" class="btn-primary btn-outline">Lihat Sertifikat →</a>
+                            <button class="btn-primary" style="padding: 0.6rem 1.2rem; cursor: pointer;" onclick="bukaDetailKegiatan()">📷 Detail Kegiatan →</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== MODAL DETAIL KEGIATAN ========== -->
+    <div id="modalKegiatan" class="modal-overlay" onclick="tutupDetailKegiatan(event)">
+        <div class="modal-container" onclick="event.stopPropagation()">
+            <button class="modal-tutup" onclick="tutupDetailKegiatanPaksa()">&times;</button>
+            <div class="modal-header">
+                <h3>📸 Detail Kegiatan Selama Program</h3>
+            </div>
+            <div class="modal-isi">
+                <!-- BAGIAN PERANMU -->
+                <div class="detail-blok">
+                    <div class="detail-judul">🎓 Posisi & Peran</div>
+                    <p style="font-size: 1rem; line-height: 1.7;">
+                        <strong>Peserta Studi Independen & Magang</strong><br>
+                        Selama kegiatan ini saya berperan sebagai <strong>Front-End Web Developer atau Hacker</strong>, bertugas menerjemahkan desain antarmuka menjadi kode halaman web yang responsif, membuat desain menggunakan Figma, serta berkontribusi dalam pengembangan proyek bersama tim menggunakan HTML, CSS, JavaScript, dan React.js.
+                    </p>
+                </div>
+
+                <!-- BAGIAN FOTO-FOTO KEGIATAN -->
+                <div class="detail-blok">
+                    <div class="detail-judul">🖼️ Dokumentasi Selama Kegiatan</div>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px; margin-top: 10px;">
+                        <!-- FOTO 1 -->
+                        <div style="border-radius: 8px; overflow: hidden; border: 1px solid #eee;">
+                            <img src="kegiatan 1.png" alt="Kegiatan 1" style="width: 100%; height: 140px; object-fit: cover;">
+                            <p style="padding: 8px; font-size: 0.9rem; margin: 0;">kegiatan peresentasi kelompok</p>
+                        </div>
+                        <!-- FOTO 2 -->
+                        <div style="border-radius: 8px; overflow: hidden; border: 1px solid #eee;">
+                            <img src="kegiatan 2.png" alt="Kegiatan 2" style="width: 100%; height: 140px; object-fit: cover;">
+                            <p style="padding: 8px; font-size: 0.9rem; margin: 0;">Sesi foto bersama</p>
+                        </div>
+                        <!-- FOTO 3 -->
+                        <div style="border-radius: 8px; overflow: hidden; border: 1px solid #eee;">
+                            <img src="kegiatan 4.png" alt="Kegiatan 3" style="width: 100%; height: 140px; object-fit: cover;">
+                            <p style="padding: 8px; font-size: 0.9rem; margin: 0;">foto selama kegiatan</p>
+                        </div>
+                        <!-- FOTO 4 -->
+                        <div style="border-radius: 8px; overflow: hidden; border: 1px solid #eee;">
+                            <img src="kegiatan 3.png" alt="Kegiatan 4" style="width: 100%; height: 140px; object-fit: cover;">
+                            <p style="padding: 8px; font-size: 0.9rem; margin: 0;">Foto penutup / kelulusan</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-primary btn-outline" onclick="tutupDetailKegiatanPaksa()">Tutup</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== SERTIFIKAT ========== -->
+    <section id="sertifikat" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">SERTIFIKAT <span class="title-accent">KEGIATAN</span></h2>
+            <div class="cert-grid">
+                <!-- SERTIFIKAT 1 -->
+                <div class="cert-card">
+                    <a href="Alyion Nita (1)_page-0001.jpg" target="_blank" class="cert-img-link">
+                        <div class="cert-img">
+                            <img src="Alyion Nita (1)_page-0001.jpg" alt="Sertifikat Kelulusan Alyion Nita" class="cert-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        </div>
+                    </a>
+                    <div class="cert-body">
+                        <h4>Sertifikat Kelulusan Program</h4>
+                        <p class="cert-place">Infinite Learning Indonesia</p>
+                        <p class="cert-date">Desember 2025</p>
+                    </div>
+                </div>
+                <!-- SERTIFIKAT 2 -->
+                <div class="cert-card">
+                    <a href="intership.png" target="_blank" class="cert-img-link">
+                        <div class="cert-img">
+                            <img src="intership.jpg" alt="Sertifikat Magang Alyion Nita" class="cert-image" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                        </div>
+                    </a>
+                    <div class="cert-body">
+                        <h4>Sertifikat Magang</h4>
+                        <p class="cert-place">Infinite Learning Indonesia</p>
+                        <p class="cert-date">Desember 2025</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PROJECT ========== -->
+    <section id="project" class="section">
+        <div class="container">
+            <h2 class="section-title">PROJECT <span class="title-accent">TERBARU</span></h2>
+            <p class="project-subtitle">Klik kartu project untuk melihat detail lengkap ↓</p>
+            <div class="project-grid">
+                <!-- PROJECT 1: BATAMGO! -->
+                <div class="project-card" onclick="bukaDetailProject(0)">
+                    <div class="project-img" style="background: url('1.png') center/cover no-repeat;"></div>
+                    <div class="project-body">
+                        <h4>BatamGo! - Platform Wisata Batam</h4>
+                        <p>Website panduan wisata Batam interaktif berisi rekomendasi destinasi, ulasan pengunjung, dan rute perjalanan dalam satu tempat.</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>React</span><span>JavaScript</span><span>Responsive</span>
+                        </div>
+                        <div class="project-lihat">Lihat Detail →</div>
+                    </div>
+                </div>
+                <!-- PROJECT 2: CAFE TITIK KUMPUL -->
+                <div class="project-card" onclick="bukaDetailProject(1)">
+                    <div class="project-img" style="background: url('2.png') center/cover no-repeat;"></div>
+                    <div class="project-body">
+                        <h4>Cafe Titik Kumpul - Website Cafe</h4>
+                        <p>Landing page untuk kafe dengan tampilan menu lengkap, fitur pesan online, dan pemindaian kode QR untuk pesan tanpa antre.</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>React</span><span>Online Order</span><span>QR Menu</span>
+                        </div>
+                        <div class="project-lihat">Lihat Detail →</div>
+                    </div>
+                </div>
+                <!-- PROJECT 3: REYRIM MOTOR -->
+                <div class="project-card" onclick="bukaDetailProject(2)">
+                    <div class="project-img" style="background: url('3.png') center/cover no-repeat;"></div>
+                    <div class="project-body">
+                        <h4>Reyrim Motor - Jual Beli & Gadai BPKB</h4>
+                        <p>Website layanan jual beli kendaraan dan gadai BPKB dengan proses cepat, aman, dan bunga lebih rendah.</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>React</span><span>Calculation</span><span>Responsive</span>
+                        </div>
+                        <div class="project-lihat">Lihat Detail →</div>
+                    </div>
+                </div>
+                <!-- PROJECT 4: FLASA - KULINER PALEMBANG -->
+                <div class="project-card" onclick="bukaDetailProject(3)">
+                    <div class="project-img" style="background: url('4.png') center/cover no-repeat;"></div>
+                    <div class="project-body">
+                        <h4>Flasa - Jelajah Kuliner Palembang</h4>
+                        <p>Website edukasi dan eksplorasi kuliner khas Palembang berisi sejarah hidangan, resep lengkap, dan rekomendasi tempat kuliner.</p>
+                        <div class="project-tags">
+                            <span>HTML</span><span>CSS</span><span>React</span><span>JavaScript</span>
+                        </div>
+                        <div class="project-lihat">Lihat Detail →</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== SKILL ========== -->
+    <section id="skill" class="section section-dark">
+        <div class="container">
+            <h2 class="section-title">KEMAMPUAN <span class="title-accent">TEKNIS</span></h2>
+            <div class="skill-text-container">
+                <div class="skill-text-block">
+                    <h4>Bahasa Pemrograman Web</h4>
+                    <p>HTML (Menengah), CSS (Menengah), JavaScript (Dasar – Menengah), React.js (Dasar – Menengah)</p>
+                </div>
+                <div class="skill-text-block">
+                    <h4>Bidang Keahlian</h4>
+                    <p>Front-End Web Development, Desain UI/UX, Pembuatan Wireframe & Prototype</p>
+                </div>
+                <div class="skill-text-block">
+                    <h4>Alat & Perangkat Lunak</h4>
+                    <p>Figma, Visual Studio Code, Git & GitHub (Dasar), Android Studio, Microsoft Office (Word, Excel, PowerPoint)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">HUBUNGI <span class="title-accent">SAYA</span></h2>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h5>Alamat</h5>
+                            <p>Tiban Ayu, Sekupang, Batam</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h5>Email</h5>
+                            <p>alyionnita.vivo22@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h5>Telepon / WhatsApp</h5>
+                            <p>0852-6409-2036</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💼</div>
+                        <div>
+                            <h5>LinkedIn</h5>
+                            <p>linkedin.com/in/alyion-nita-1aa178339</p>
+                        </div>
+                    </div>
+                    <div class="contact-sosmed">
+                        <a href="https://www.linkedin.com/in/alyion-nita-1aa178339" target="_blank" rel="noopener">in</a>
+                        <a href="mailto:alyionnita.vivo22@gmail.com">@</a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <input type="text" placeholder="Nama Lengkap" required>
+                        <input type="email" placeholder="Email Aktif" required>
+                    </div>
+                    <input type="text" placeholder="Subjek Pesan">
+                    <textarea rows="6" placeholder="Tulis pesan kamu di sini..." required></textarea>
+                    <button type="submit" class="btn-primary btn-full">Kirim Pesan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Alyion Nita — Front-End Web Developer. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ========== MODAL DETAIL PROJECT ========== -->
+    <div id="modalProject" class="modal-overlay" onclick="tutupModal(event)">
+        <div class="modal-container" onclick="event.stopPropagation()">
+            <button class="modal-tutup" onclick="tutupModalPaksa()" aria-label="Tutup">×</button>
+            <div class="modal-gambar">
+                <img id="modalImg" src="" alt="Preview Project">
+            </div>
+            <div class="modal-header">
+                <h3 id="modalJudul">Nama Project</h3>
+                <div id="modalTags" class="project-tags"></div>
+            </div>
+            <div class="modal-link-demo" style="margin-bottom: 1.2rem;">
+                <a id="modalLinkDemo" href="" target="_blank" class="btn-primary" style="display: inline-flex; align-items: center; gap: 0.5rem;">
+                    🔗 Kunjungi Demo Proyek
+                </a>
+            </div>
+            <div class="modal-isi">
+                <div class="detail-blok">
+                    <div class="detail-judul">📋 Ringkasan Proyek</div>
+                    <p id="modalRingkasan" class="detail-teks"></p>
+                </div>
+                <div class="detail-blok">
+                    <div class="detail-judul">💡 Dampak Proyek</div>
+                    <ul id="modalDampak" class="detail-list"></ul>
+                </div>
+                <div class="detail-blok">
+                    <div class="detail-judul">🤝 Kontribusi Saya</div>
+                    <ul id="modalKontribusi" class="detail-list"></ul>
+                </div>
+                <div class="detail-blok">
+                    <div class="detail-judul">🎓 Apa yang Saya Pelajari</div>
+                    <ul id="modalPelajari" class="detail-list"></ul>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-primary btn-outline" onclick="tutupModalPaksa()">Tutup</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========== JAVASCRIPT ========== -->
+    <script>
+        // ==============================================
+        // DATA PROYEK
+        // ==============================================
+        const dataProject = [
+            {
+                judul: "BatamGo! - Platform Wisata Batam",
+                gambar: "1.png",
+                linkDemo: "https://batamgo.vercel.app",
+                tags: ["HTML", "CSS", "React", "JavaScript", "Responsive"],
+                ringkasan: "Website panduan wisata Batam berbasis React yang menyajikan rekomendasi tempat menarik, kuliner, penginapan, serta rute perjalanan. Dilengkapi fitur pencarian, ulasan pengunjung, dan informasi lengkap tiap destinasi agar wisatawan mudah merencanakan kunjungan.",
+                dampak: [
+                    "Menyediakan panduan wisata Batam yang terstruktur dan mudah diakses oleh siapa saja.",
+                    "Membantu mempromosikan destinasi wisata di Kota Batam secara digital.",
+                    "Pengguna dapat menemukan informasi tempat wisata, rating, dan lokasi dalam satu halaman.",
+                    "Bisa diakses kapan saja melalui berbagai perangkat dengan tampilan yang nyaman."
+                ],
+                kontribusi: [
+                    "Merancang struktur konten dan tampilan antarmuka pengguna.",
+                    "Mengembangkan halaman menggunakan HTML, CSS, dan React.",
+                    "Menyusun data tempat wisata beserta informasi deskripsi dan lokasinya.",
+                    "Memastikan tampilan responsif dan nyaman dibaca di HP maupun komputer.",
+                    "Melakukan pengujian tampilan agar konsisten di berbagai perangkat."
+                ],
+                pelajari: [
+                    "Penerapan komponen dan struktur tampilan menggunakan React.",
+                    "Penyusunan konten informatif agar mudah dipahami pengunjung.",
+                    "Teknik penataan tampilan agar informasi banyak tetap rapi.",
+                    "Pentingnya kecepatan akses dan keterbacaan pada website informasi.",
+                    "Cara menyusun proyek agar mudah dikembangkan kembali."
+                ]
+            },
+            {
+                judul: "Cafe Titik Kumpul - Website Cafe",
+                gambar: "2.png",
+                linkDemo: "https://website-titik-kumpul-cwyl.vercel.app/",
+                tags: ["HTML", "CSS", "React", "Online Order", "QR Menu"],
+                ringkasan: "Landing page kafe berbasis React dengan tampilan menu yang menarik dan mudah dibaca. Pelanggan dapat melihat daftar menu lengkap, memindai kode QR untuk melihat menu, serta melakukan pemesanan langsung tanpa perlu mengantre di kasir.",
+                dampak: [
+                    "Mempermudah pelanggan melihat menu dan memesan secara mandiri lewat kode QR.",
+                    "Mengurangi antrean dan melayani pesanan pelanggan dengan lebih cepat.",
+                    "Kafe memiliki kehadiran daring yang profesional dan mudah dibagikan.",
+                    "Informasi lokasi, jam operasional, dan kontak kafe tersedia jelas bagi pengunjung."
+                ],
+                kontribusi: [
+                    "Merancang tampilan halaman depan, bagian menu, dan informasi kafe.",
+                    "Mengembangkan tampilan dengan HTML, CSS, dan React.",
+                    "Membuat bagian menu terstruktur dan mudah dibaca pelanggan.",
+                    "Menyertakan panduan cara pemindaian QR untuk pesan mandiri.",
+                    "Memastikan tampilan nyaman dibuka dari ponsel pelanggan."
+                ],
+                pelajari: [
+                    "Pentingnya tata letak yang bersih dan sederhana untuk website bisnis.",
+                    "Penerapan fitur berbasis QR untuk pengalaman pelanggan yang praktis.",
+                    "Menyusun informasi agar pelanggan cepat paham cara memesan.",
+                    "Teknik menampilkan daftar menu agar menarik namun tetap rapi.",
+                    "Mengembangkan halaman yang responsif dan cepat dimuat."
+                ]
+            },
+            {
+                judul: "Reyrim Motor - Jual Beli & Gadai BPKB",
+                gambar: "3.png",
+                linkDemo: "https://reyrim-motorrr.vercel.app/",
+                tags: ["HTML", "CSS", "React", "Calculation", "Responsive"],
+                ringkasan: "Website layanan jual beli kendaraan dan gadai BPKB berbasis React. Dilengkapi fitur simulasi perhitungan angsuran sehingga nasabah bisa memperkirakan dana dan cicilan yang akan diperoleh dengan proses cepat, aman, dan bunga rendah.",
+                dampak: [
+                    "Mempermudah calon nasabah memahami layanan jual beli dan gadai BPKB secara daring.",
+                    "Tersedia kalkulator simulasi sehingga perkiraan dana dan angsuran dapat diketahui sejak awal.",
+                    "Menjelaskan tahapan pengajuan agar nasabah tidak bingung mengurus prosesnya.",
+                    "Meningkatkan kepercayaan karena informasi layanan, alamat, dan kontak ditampilkan lengkap."
+                ],
+                kontribusi: [
+                    "Merancang struktur halaman, layanan, daftar kendaraan, dan formulir simulasi.",
+                    "Mengembangkan fitur kalkulator simulasi gadai menggunakan logika perhitungan.",
+                    "Mengembangkan tampilan dengan HTML, CSS, dan React.",
+                    "Menyusun informasi layanan, syarat, dan alur agar mudah dipahami.",
+                    "Memastikan tampilan rapi dan dapat diakses dari berbagai ukuran layar."
+                ],
+                pelajari: [
+                    "Menerapkan logika perhitungan matematika ke dalam tampilan antarmuka.",
+                    "Menyederhanakan informasi layanan yang rumit agar mudah dipahami pengunjung.",
+                    "Pentingnya kejelasan informasi pada layanan keuangan agar terpercaya.",
+                    "Penerapan komponen dinamis dengan React untuk kalkulator.",
+                    "Mengembangkan halaman bisnis dengan tampilan yang rapi dan profesional."
+                ]
+            },
+            {
+                judul: "Flasa - Jelajah Kuliner Palembang",
+                gambar: "4.png",
+                linkDemo: "https://flasa.infinitelearningstudent.id/home",
+                tags: ["HTML", "CSS", "React", "JavaScript"],
+                ringkasan: "Website edukasi dan eksplorasi kuliner khas Palembang yang berisi latar belakang sejarah hidangan, penjelasan makna di balik makanan, serta resep lengkap dan rekomendasi tempat kuliner yang bisa dikunjungi.",
+                dampak: [
+                    "Melestarikan dan memperkenalkan kekayaan kuliner khas Palembang secara digital.",
+                    "Pengguna dapat mempelajari sejarah dan makna dari tiap hidangan yang ada.",
+                    "Menyediakan resep yang bisa dipelajari dan dicoba sendiri oleh pembaca.",
+                    "Menjadi sumber referensi yang informatif dan menarik bagi pecinta kuliner."
+                ],
+                kontribusi: [
+                    "Mengumpulkan dan menyusun informasi sejarah serta penjelasan tiap hidangan.",
+                    "Merancang tampilan agar pembaca nyaman membaca konten yang cukup panjang.",
+                    "Mengembangkan antarmuka menggunakan HTML, CSS, dan React.",
+                    "Menata resep dan daftar tempat kuliner agar mudah dibaca dan diikuti.",
+                    "Memastikan navigasi antar informasi berjalan lancar dan tampil rapi."
+                ],
+                pelajari: [
+                    "Cara menyajikan konten berbasis artikel agar tetap menarik dibaca.",
+                    "Mengelola banyak informasi agar tetap terstruktur dan mudah dinavigasi.",
+                    "Penerapan komponen React untuk menampilkan daftar konten secara dinamis.",
+                    "Memadukan nilai budaya dan pengetahuan ke dalam tampilan web yang modern.",
+                    "Pentingnya tipografi dan jarak yang nyaman untuk halaman berisi tulisan."
+                ]
+            }
+        ];
+
+        // ==============================================
+        // FUNGSI BUKA / TUTUP MODAL PROYEK
+        // ==============================================
+        const modal = document.getElementById('modalProject');
+        function bukaDetailProject(indeks) {
+            const p = dataProject[indeks];
+            if (!p) return;
+            const imgEl = document.getElementById('modalImg');
+            if (p.gambar) {
+                imgEl.src = p.gambar;
+                imgEl.style.display = 'block';
+            } else {
+                imgEl.style.display = 'none';
+            }
+            document.getElementById('modalJudul').textContent = p.judul;
+            const linkDemoEl = document.getElementById('modalLinkDemo');
+            if (p.linkDemo) {
+                linkDemoEl.href = p.linkDemo;
+                linkDemoEl.style.display = 'inline-flex';
+            } else {
+                linkDemoEl.style.display = 'none';
+            }
+            const tagBox = document.getElementById('modalTags');
+            tagBox.innerHTML = p.tags.map(t => `<span>${t}</span>`).join('');
+            document.getElementById('modalRingkasan').textContent = p.ringkasan;
+            const isiList = (id, arr) => {
+                document.getElementById(id).innerHTML = arr.map(item => `<li>${item}</li>`).join('');
+            };
+            isiList('modalDampak', p.dampak);
+            isiList('modalKontribusi', p.kontribusi);
+            isiList('modalPelajari', p.pelajari);
+            modal.classList.add('modal-aktif');
+            document.body.style.overflow = 'hidden';
+        }
+        function tutupModal(e) {
+            if (e.target === modal) tutupModalPaksa();
+        }
+        function tutupModalPaksa() {
+            modal.classList.remove('modal-aktif');
+            document.body.style.overflow = '';
+        }
+
+        // ==============================================
+        // FUNGSI BUKA / TUTUP MODAL DETAIL KEGIATAN
+        // ==============================================
+        const modalKegiatan = document.getElementById('modalKegiatan');
+        function bukaDetailKegiatan() {
+            modalKegiatan.classList.add('modal-aktif');
+            document.body.style.overflow = 'hidden';
+        }
+        function tutupDetailKegiatan(e) {
+            if (e.target === modalKegiatan) tutupDetailKegiatanPaksa();
+        }
+        function tutupDetailKegiatanPaksa() {
+            modalKegiatan.classList.remove('modal-aktif');
+            document.body.style.overflow = '';
+        }
+
+        // Tombol ESC tutup semua modal
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape') {
+                tutupModalPaksa();
+                tutupDetailKegiatanPaksa();
+            }
+        });
+
+        // ==============================================
+        // NAVBAR & SCROLL
+        // ==============================================
+        const navbar = document.getElementById('navbar');
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('nav-scrolled', window.scrollY > 60);
+        });
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('navMenu');
+        hamburger.addEventListener('click', () => {
+            const isOpen = navMenu.classList.toggle('active');
+            hamburger.classList.toggle('active', isOpen);
+            hamburger.setAttribute('aria-expanded', isOpen);
+            if (!modal.classList.contains('modal-aktif') && !modalKegiatan.classList.contains('modal-aktif')) {
+                document.body.style.overflow = isOpen ? 'hidden' : '';
+            }
+        });
+        const navLinks = document.querySelectorAll('.nav-link');
+        const sections = document.querySelectorAll('section[id]');
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+                const target = document.querySelector(link.getAttribute('href'));
+                if (target) {
+                    const offsetTop = target.offsetTop - 75;
+                    window.scrollTo({ top: offsetTop, behavior: 'smooth' });
+                }
+                navMenu.classList.remove('active');
+                hamburger.classList.remove('active');
+                document.body.style.overflow = '';
+            });
+        });
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(sec => {
+                if (window.scrollY >= sec.offsetTop - 120) current = sec.id;
+            });
+            navLinks.forEach(link => {
+                link.classList.toggle('active', link.getAttribute('href') === `#${current}`);
+            });
+        });
+
+        // Form kontak
+        document.getElementById('contactForm').addEventListener('submit', e => {
+            e.preventDefault();
+            alert('✅ Pesan berhasil dikirim! Terima kasih sudah menghubungi saya.');
+            e.target.reset();
+        });
+
+        // Animasi muncul saat scroll
+        const fadeObserver = new IntersectionObserver(entries => {
+            entries.forEach(en => en.target.classList.toggle('fade-in', en.isIntersecting));
+        }, { threshold: 0.12 });
+        document.querySelectorAll('.section > .container').forEach(el => {
+            el.classList.add('fade-element');
+            fadeObserver.observe(el);
+        });
+    </script>
+</body>
+</html>

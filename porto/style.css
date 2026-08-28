@@ -1,0 +1,955 @@
+/* =====================================================
+   PORTFOLIO ALYION NITA — FINAL CSS v2
+   ✅ Experience: 1 kegiatan (Infinite Learning)
+   ✅ Navbar + Section Sertifikat ditambahkan
+   ✅ Full Responsif: HP / Tablet / Laptop / PC
+   ===================================================== */
+
+/* ---------- RESET DASAR ---------- */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+}
+
+:root {
+    --black: #000000;
+    --black-soft: #0a0a0a;
+    --white: #ffffff;
+    --gray: #9a9a9a;
+    --gray-light: #c4c4c4;
+    --gray-line: rgba(255, 255, 255, 0.12);
+    --font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+body {
+    font-family: var(--font);
+    background-color: var(--black);
+    color: var(--white);
+    line-height: 1.7;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+
+.container {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 28px;
+}
+
+/* =====================================================
+   NAVBAR
+   ===================================================== */
+#navbar {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%;
+    z-index: 9999;
+    padding: 22px 0;
+    background: transparent;
+    transition: all 0.3s ease;
+}
+
+#navbar.nav-scrolled {
+    background: rgba(0, 0, 0, 0.96);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+    padding: 14px 0;
+    border-bottom: 1px solid var(--gray-line);
+}
+
+.nav-container {
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 28px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    font-size: 17px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.logo-line {
+    display: inline-block;
+    width: 22px;
+    height: 3px;
+    background: var(--white);
+}
+
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-link {
+    color: var(--gray);
+    font-size: 12.5px;
+    font-weight: 500;
+    letter-spacing: 0.6px;
+    text-transform: uppercase;
+    transition: color 0.2s ease;
+    position: relative;
+    padding: 4px 0;
+    white-space: nowrap;
+}
+
+.nav-link:hover, .nav-link.active { color: var(--white); }
+
+.nav-link.active::after {
+    content: '';
+    position: absolute;
+    left: 0; bottom: -4px;
+    width: 100%; height: 2px;
+    background: var(--white);
+}
+
+/* HAMBURGER */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    padding: 6px;
+}
+
+.hamburger span {
+    width: 28px; height: 2px;
+    background: var(--white);
+    transition: all 0.3s ease;
+}
+
+.hamburger.active span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+/* =====================================================
+   HERO — RATA TENGAH SEMPURNA
+   ===================================================== */
+.hero {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+    background: var(--black);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 90px 28px 80px;
+}
+
+.hero-wrapper {
+    width: 100%;
+    max-width: 1240px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 1100px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.hero-sub {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    color: var(--white);
+    margin-bottom: 22px;
+}
+
+.hero-icon {
+    width: 18px; height: 14px;
+    border-top: 3px solid var(--white);
+    border-bottom: 3px solid var(--white);
+    position: relative;
+    flex-shrink: 0;
+}
+.hero-icon::after {
+    content: '';
+    position: absolute;
+    top: 50%; left: 0;
+    width: 100%; height: 3px;
+    background: var(--white);
+    transform: translateY(-50%);
+}
+
+.hero-title {
+    width: 100%;
+    font-size: clamp(64px, 13.5vw, 190px);
+    font-weight: 900;
+    line-height: 0.85;
+    letter-spacing: -3px;
+    text-transform: uppercase;
+    margin: 0 0 18px;
+    text-align: left;
+    word-break: break-word;
+}
+
+.hero-tag {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    margin: 0;
+    padding: 0;
+}
+
+.hero-tag span {
+    display: inline-block;
+    border: 2px solid var(--white);
+    padding: 10px 30px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4.5px;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.hero-footer {
+    position: absolute;
+    left: 40px; bottom: 28px;
+    font-size: 12px;
+    color: var(--gray);
+    letter-spacing: 0.8px;
+    z-index: 2;
+}
+
+/* =====================================================
+   SECTION UMUM
+   ===================================================== */
+.section {
+    padding: 120px 0;
+    background: var(--black);
+}
+
+.section-dark {
+    background: var(--black-soft);
+    border-top: 1px solid var(--gray-line);
+    border-bottom: 1px solid var(--gray-line);
+}
+
+.section-title {
+    font-size: clamp(30px, 4.8vw, 58px);
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: -1.2px;
+    margin-bottom: 64px;
+    line-height: 1;
+}
+
+.title-accent { color: var(--gray); font-weight: 800; }
+
+/* =====================================================
+   ABOUT ME
+   ===================================================== */
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.img-placeholder {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    background: linear-gradient(135deg, #141414, #262626);
+    border: 2px solid var(--gray-line);
+}
+
+.about-text h3 {
+    font-size: clamp(24px, 3vw, 30px);
+    font-weight: 800;
+    margin-bottom: 18px;
+    letter-spacing: -0.5px;
+}
+
+.about-text p {
+    color: var(--gray-light);
+    margin-bottom: 16px;
+    font-size: 15px;
+    text-align: justify;
+}
+
+.about-info {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 24px;
+    margin: 30px 0 34px;
+    font-size: 14.5px;
+}
+
+.about-info strong {
+    color: var(--white);
+    margin-right: 6px;
+    font-weight: 700;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: var(--white);
+    color: var(--black);
+    padding: 14px 38px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    font-size: 12.5px;
+    transition: all 0.25s ease;
+    border: 2px solid var(--white);
+}
+.btn-primary:hover { background: transparent; color: var(--white); }
+
+.btn-outline {
+    background: transparent;
+    color: var(--white);
+    margin-top: 10px;
+}
+.btn-outline:hover { background: var(--white); color: var(--black); }
+
+.btn-full { width: 100%; text-align: center; }
+
+/* =====================================================
+   TIMELINE — PENDIDIKAN & EXPERIENCE
+   ===================================================== */
+.timeline {
+    position: relative;
+    max-width: 980px;
+}
+
+.timeline::before {
+    content: '';
+    position: absolute;
+    left: 170px; top: 0; bottom: 0;
+    width: 2px;
+    background: var(--gray-line);
+}
+
+.timeline-item {
+    display: grid;
+    grid-template-columns: 140px 1fr;
+    gap: 50px;
+    margin-bottom: 56px;
+    position: relative;
+}
+.timeline-item:last-child { margin-bottom: 0; }
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: 164px; top: 7px;
+    width: 14px; height: 14px;
+    background: var(--white);
+    border-radius: 50%;
+    z-index: 2;
+}
+
+.timeline-year {
+    font-weight: 800;
+    font-size: 14.5px;
+    letter-spacing: 0.8px;
+    padding-top: 4px;
+    line-height: 1.5;
+    text-align: left;
+}
+
+.timeline-content h4 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.timeline-place {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 12px;
+    font-style: italic;
+}
+
+.timeline-content p, .timeline-content li {
+    color: var(--gray-light);
+    font-size: 14.5px;
+}
+
+.timeline-content ul {
+    padding-left: 20px;
+    margin: 8px 0 14px;
+    list-style: disc;
+}
+.timeline-content li { margin-bottom: 4px; }
+
+/* =====================================================
+   SERTIFIKAT — SECTION BARU
+   ===================================================== */
+.cert-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 28px;
+    margin-bottom: 24px;
+}
+
+.cert-card {
+    background: var(--black);
+    border: 1px solid var(--gray-line);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+.cert-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--white);
+}
+
+.cert-img {
+    width: 100%;
+    aspect-ratio: 1.4 / 1;
+    background: linear-gradient(135deg, #151515, #2a2a2a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 1px solid var(--gray-line);
+}
+
+.cert-label {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--gray);
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.cert-body {
+    padding: 22px;
+}
+
+.cert-body h4 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    line-height: 1.4;
+}
+
+.cert-place {
+    color: var(--gray);
+    font-size: 13.5px;
+    font-style: italic;
+    margin-bottom: 4px;
+}
+
+.cert-date {
+    color: var(--gray-light);
+    font-size: 12.5px;
+    letter-spacing: 0.5px;
+}
+
+.cert-note {
+    text-align: center;
+    color: var(--gray);
+    font-size: 12.5px;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+/* =====================================================
+   PROJECT
+   ===================================================== */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 32px;
+}
+
+.project-card {
+    background: var(--black-soft);
+    border: 1px solid var(--gray-line);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+.project-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--white);
+}
+
+.project-img {
+    width: 100%;
+    height: 210px;
+    background: linear-gradient(135deg, #1a1a1a, #303030);
+}
+
+.project-body { padding: 26px; }
+.project-body h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+.project-body p {
+    color: var(--gray);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+.project-tags span {
+    border: 1px solid var(--gray-line);
+    padding: 4px 11px;
+    font-size: 10.5px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--gray-light);
+}
+
+/* =====================================================
+   SKILL — TEKS RAPI TANPA GARIS
+   ===================================================== */
+.skill-text-container {
+    display: flex;
+    flex-direction: column;
+    gap: 38px;
+    max-width: 900px;
+}
+
+.skill-text-block h4 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--gray-line);
+    display: inline-block;
+}
+
+.skill-text-block p {
+    color: var(--gray-light);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* =====================================================
+   CONTACT
+   ===================================================== */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 70px;
+}
+
+.contact-item {
+    display: flex;
+    gap: 18px;
+    align-items: flex-start;
+    margin-bottom: 30px;
+}
+
+.contact-icon {
+    width: 50px; height: 50px;
+    border: 1px solid var(--gray-line);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 20px;
+}
+
+.contact-item h5 {
+    font-size: 15px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+.contact-item p {
+    color: var(--gray-light);
+    font-size: 14px;
+    word-break: break-word;
+}
+
+.contact-sosmed {
+    display: flex;
+    gap: 12px;
+    margin-top: 34px;
+}
+.contact-sosmed a {
+    width: 44px; height: 44px;
+    border: 1px solid var(--gray-line);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 14px;
+    transition: all 0.25s ease;
+}
+.contact-sosmed a:hover { background: var(--white); color: var(--black); }
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+}
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 17px;
+}
+
+.contact-form input, .contact-form textarea {
+    width: 100%;
+    padding: 15px 18px;
+    background: transparent;
+    border: 1px solid var(--gray-line);
+    color: var(--white);
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.2s ease;
+    resize: vertical;
+}
+.contact-form input:focus, .contact-form textarea:focus { border-color: var(--white); }
+.contact-form input::placeholder, .contact-form textarea::placeholder { color: #5a5a5a; }
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
+.footer {
+    padding: 32px 0;
+    border-top: 1px solid var(--gray-line);
+    text-align: center;
+    color: var(--gray);
+    font-size: 13px;
+    letter-spacing: 0.4px;
+}
+
+/* =====================================================
+   ANIMASI
+   ===================================================== */
+.fade-element {
+    opacity: 0;
+    transform: translateY(32px);
+    transition: all 0.85s cubic-bezier(.2,.8,.2,1);
+}
+.fade-element.fade-in {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =====================================================
+   🔴 RESPONSIF — SEMUA PERANGKAT
+   ===================================================== */
+
+/* ---------- TABLET (769px — 1100px) ---------- */
+@media (max-width: 1100px) {
+    .container, .nav-container, .hero-wrapper { padding: 0 24px; }
+    .nav-menu { gap: 20px; }
+    .nav-link { font-size: 11.5px; }
+    .about-grid { gap: 50px; }
+    .contact-grid { gap: 50px; }
+    .timeline::before { left: 150px; }
+    .timeline-item { grid-template-columns: 120px 1fr; gap: 44px; }
+    .timeline-item::before { left: 144px; }
+    .hero-footer { left: 24px; }
+}
+
+/* ---------- HP BESAR / TABLET KECIL (≤ 900px) ---------- */
+@media (max-width: 900px) {
+    /* NAV MENU JADI SIDEBAR */
+    .nav-menu {
+        position: fixed;
+        top: 0; right: -100%;
+        width: 82%;
+        height: 100vh;
+        background: rgba(0,0,0,0.99);
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-start;
+        padding: 110px 32px 40px;
+        gap: 26px;
+        transition: right 0.35s ease;
+        border-left: 1px solid var(--gray-line);
+        z-index: -1;
+    }
+    .nav-menu.active { right: 0; }
+    .nav-link { font-size: 14.5px; }
+    .hamburger { display: flex; z-index: 10; }
+
+    /* TATA LETAK KOLOM JADI SATU */
+    .about-grid, .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 44px;
+    }
+    .about-img { max-width: 360px; margin: 0 auto; }
+
+    /* TIMELINE VERSI HP */
+    .timeline::before { left: 8px; }
+    .timeline-item {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        padding-left: 40px;
+    }
+    .timeline-item::before { left: 2px; }
+    .timeline-year { text-align: left; }
+
+    .form-row { grid-template-columns: 1fr; }
+
+    /* HERO */
+    .hero-tag span {
+        padding: 8px 20px;
+        font-size: 11.5px;
+        letter-spacing: 3px;
+    }
+    .hero-sub {
+        font-size: 13px;
+        letter-spacing: 5px;
+    }
+    .hero-footer {
+        left: 20px; bottom: 22px;
+        font-size: 11px;
+    }
+}
+
+/* ---------- HP KECIL (≤ 560px) ---------- */
+@media (max-width: 560px) {
+    .container, .nav-container, .hero-wrapper { padding: 0 18px; }
+    .section { padding: 85px 0; }
+    .section-title { margin-bottom: 44px; }
+    .about-info { grid-template-columns: 1fr; }
+    .hero { padding: 80px 18px 70px; }
+    .hero-title { letter-spacing: -2px; }
+    .hero-tag { justify-content: flex-start; }
+    .hero-footer {
+        position: static;
+        margin-top: 60px;
+        text-align: center;
+        left: auto; bottom: auto;
+    }
+    .skill-text-block p { font-size: 14.5px; }
+    .cert-grid { gap: 22px; }
+}
+
+/* ---------- LAYAR SANGAT LEBAR (≥ 1600px) ---------- */
+@media (min-width: 1600px) {
+    .hero-wrapper, .container, .nav-container { max-width: 1320px; }
+    .hero-title { font-size: 200px; }
+}
+
+/* =====================================================
+   ✨ MODAL DETAIL PROJECT — BARU DITAMBAHKAN
+   ===================================================== */
+
+/* Latar belakang gelap menutupi seluruh layar */
+.modal-overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100vh;
+    background: rgba(0, 0, 0, 0.88);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    z-index: 99999;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 40px 20px;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+    overflow-y: auto;
+}
+
+/* Saat modal aktif / muncul */
+.modal-overlay.modal-aktif {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Kotak putih / isinya */
+.modal-container {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+    background: #000;
+    border: 1px solid var(--gray-line);
+    border-radius: 4px;
+    overflow: hidden;
+    transform: translateY(40px) scale(0.96);
+    transition: transform 0.35s cubic-bezier(.2,.8,.2,1);
+}
+
+.modal-overlay.modal-aktif .modal-container {
+    transform: translateY(0) scale(1);
+}
+
+/* Tombol tutup pojok kanan atas */
+.modal-tutup {
+    position: absolute;
+    top: 14px; right: 16px;
+    z-index: 10;
+    width: 42px; height: 42px;
+    background: rgba(0,0,0,0.7);
+    color: #fff;
+    border: 1px solid var(--gray-line);
+    font-size: 28px;
+    line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border-radius: 2px;
+}
+.modal-tutup:hover {
+    background: #fff;
+    color: #000;
+}
+
+/* Gambar besar di atas */
+.modal-gambar {
+    width: 100%;
+    aspect-ratio: 16 / 7;
+    background: linear-gradient(135deg, #141414, #2a2a2a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-bottom: 1px solid var(--gray-line);
+}
+.modal-gambar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Bagian judul + tag */
+.modal-header {
+    padding: 30px 34px 10px;
+    border-bottom: 1px solid var(--gray-line);
+}
+.modal-header h3 {
+    font-size: clamp(22px, 3vw, 30px);
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin-bottom: 14px;
+    text-transform: uppercase;
+}
+.modal-header .project-tags {
+    margin-bottom: 20px;
+}
+
+/* Isi detail */
+.modal-isi {
+    padding: 10px 34px 20px;
+}
+
+/* Setiap blok (Ringkasan / Dampak / dll) */
+.detail-blok {
+    padding: 22px 0;
+    border-bottom: 1px solid var(--gray-line);
+}
+.detail-blok:last-of-type {
+    border-bottom: none;
+}
+
+/* Judul tiap blok */
+.detail-judul {
+    font-size: 17px;
+    font-weight: 700;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin-bottom: 12px;
+    padding-left: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Isi teks */
+.detail-teks {
+    color: var(--gray-light);
+    font-size: 15px;
+    line-height: 1.85;
+    text-align: justify;
+}
+
+/* List bullet */
+.detail-list {
+    padding-left: 22px;
+    margin: 0;
+    list-style: disc;
+}
+.detail-list li {
+    color: var(--gray-light);
+    font-size: 14.8px;
+    line-height: 1.8;
+    margin-bottom: 6px;
+}
+.detail-list li:last-child {
+    margin-bottom: 0;
+}
+
+/* Tombol bawah */
+.modal-footer {
+    padding: 20px 34px 30px;
+    display: flex;
+    justify-content: flex-end;
+    border-top: 1px solid var(--gray-line);
+}
+
+/* Kartu project jadi bisa diklik */
+.project-card {
+    cursor: pointer;
+    position: relative;
+}
+.project-lihat {
+    margin-top: 16px;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    transition: transform 0.2s ease;
+}
+.project-card:hover .project-lihat {
+    transform: translateX(4px);
+}
+.project-subtitle {
+    color: var(--gray);
+    margin: -40px 0 36px;
+    font-size: 14px;
+    font-style: italic;
+}
+
+/* ---------- RESPONSIF MODAL DI HP ---------- */
+@media (max-width: 700px) {
+    .modal-overlay { padding: 10px 0; }
+    .modal-container { border-radius: 0; }
+    .modal-header { padding: 24px 20px 8px; }
+    .modal-isi { padding: 6px 20px 10px; }
+    .modal-footer { padding: 16px 20px 24px; }
+    .detail-blok { padding: 18px 0; }
+    .modal-tutup { top: 10px; right: 10px; width: 38px; height: 38px; font-size: 24px; }
+}
